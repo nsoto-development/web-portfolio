@@ -130,18 +130,21 @@ export const portfolioData = {
     {
       id: "sedgwick",
       company: "Sedgwick Repair Solutions",
-      role: "Senior IT Application Specialist",
+      role: "Senior IT Application Development Specialist",
       dates: "Feb 2026 – Current",
       location: "Jacksonville, FL",
       detail:
         "Mission-critical .NET data ingestion between XactAnalysis, Cotality, and Salesforce over HTTP and SFTP.",
       bullets: [
-        "Maintain .NET data ingestion pipelines between XactAnalysis, Cotality, and Salesforce over HTTP/SFTP for performance and stability.",
-        "Maintain client-facing ASP.NET websites and ship feature enhancements.",
-        "Configured a Cursor workspace against legacy Visual SourceSafe repos to preserve system knowledge after the original architect retired; authored living engineer-ready context for AI-assisted work across 20+ inherited microservice projects.",
-        "Authored a phased VSS-to-Git (Azure DevOps) migration plan now in organizational review; the same workspace accelerates feature work and custom log-parsing workflows.",
+        "Carrier Onboarding: Built a repeatable onboarding process that takes a new insurance carrier through development and deployment in about one day once requirements are complete; 10+ carriers delivered.",
+        "Systems Ownership: Maintain and enhance 20+ inherited .NET projects (console processors, microservice Web APIs on IIS) that move claims data between XactAnalysis, Symbility (Cotality), Salesforce, and SQL Server over HTTP and SFTP.",
+        "Deployment Tooling: Built tools used daily to package releases, require human sign-off, keep full configuration files out of deployments, and back up servers before changes.",
+        "Production Diagnostics: Built read-only configuration-drift reports and a log-analysis workflow to find carrier misconfigurations and triage integration failures.",
+        "AI-Assisted Engineering: Built a Cursor workspace backed by 120+ technical documents and guardrails that block unapproved SQL, preserving system knowledge after the original architect retired.",
+        "Legacy Modernization: Built a bridge that allows daily development in Git while Visual SourceSafe remains the system of record; maintain SQL Server schema changes in a versioned repository; drafted a phased Azure DevOps migration plan.",
+        "Feature Development: Develop carrier export, zip-coverage, and temporary-housing features across client-facing ASP.NET sites and Salesforce integrations; currently building Salesforce OAuth sign-in to replace a retiring login method.",
       ],
-      stack: ["C#", ".NET", "Salesforce", "SFTP", "AI-assisted workflows"],
+      stack: ["C#", ".NET", "ASP.NET", "SQL Server", "Salesforce", "SFTP", "AI-assisted workflows"],
       status: "Current",
     },
     {
